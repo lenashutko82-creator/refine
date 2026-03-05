@@ -495,7 +495,7 @@ function App() {
 export default App;
 ```
 
-Here we define our login and signup pages. We then use the Refine's [router-provider](https://refine.dev/core/docs/packages/documentation/routers/) and [useNavigaton](https://refine.dev/core/docs/core/hooks/navigation/useNavigation/) hooks to switch between login and signup.
+Here we define our login and signup pages. We then use the Refine's [router-provider](https://refine.dev/core/docs/packages/documentation/routers/) and [useNavigation](https://refine.dev/core/docs/core/hooks/navigation/useNavigation/) hooks to switch between login and signup.
 
 <img src="https://refine.ams3.cdn.digitaloceanspaces.com/blog/2021-11-12-issue-tracker-refine/login.avif" alt="Login page" />
 <br />
